@@ -24,7 +24,7 @@
 This was the final lab for APS105, my C programming course at U of T. The original goal was just to make an AI that could beat the bottom 3 course models to get full marks. Once I had that working, I found it really entertaining and wanted to keep going to try and beat higher and higher models, so that's how the project evolved.
 
 > [!NOTE]
-> This was a course project, so the source code is private. I'm happy to walk through it in an interview.
+> This was a course project so the source code is private, but I can show it in an interview.
 
 ## Search
 
